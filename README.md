@@ -24,6 +24,13 @@ Acesse o protótipo interativo no Figma:
 
 **Arquivo-fonte:** [`docs/NutriDecifra.fig.zip`](<docs/NutriDecifra.fig.zip>) — exportação do arquivo do Figma, importável no Figma Desktop.
 
+## Aplicação web
+
+Protótipo funcional do NutriDecifra em versão web:
+
+- 🌐 **Demo publicada:** [nutri-decifra.vercel.app](https://nutri-decifra.vercel.app/)
+- 💻 **Repositório:** [ProjetoA3-UNP/NutriDecifra](https://github.com/ProjetoA3-UNP/NutriDecifra)
+
 ## Apresentação
 
 Os slides do projeto A3 ficam na pasta [`docs/`](docs/):
