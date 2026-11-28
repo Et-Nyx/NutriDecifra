@@ -22,6 +22,8 @@ Acesse o protótipo interativo no Figma:
 
 > Na tela de **Entrar**, o protótipo oferece três caminhos: conta do cliente (**Minhas compras**), acesso da equipe (**Administrador** ou **Nutricionista**) e recuperação de senha. Para trocar de perfil na demonstração, saia da conta e volte ao login.
 
+**Arquivo-fonte:** [`docs/NutriDecifra.fig.zip`](<docs/NutriDecifra.fig.zip>) — exportação do arquivo do Figma, importável no Figma Desktop.
+
 ## Apresentação
 
 Os slides do projeto A3 ficam na pasta [`docs/`](docs/):
@@ -40,4 +42,4 @@ Os slides do projeto A3 ficam na pasta [`docs/`](docs/):
 ## Disciplina
 
 **Projeto A3 — Exploração Digital e Fundamentos Tecnológicos**
-Universidade Potiguar (UnP) · Prof. Erivelton Lima · 2026.2
+Universidade Potiguar (UnP) · Prof. Erivelton Lima · Prof. José Padilha · 2026.2
