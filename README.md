@@ -31,6 +31,14 @@ Protótipo funcional do NutriDecifra em versão web:
 - 🌐 **Demo publicada:** [nutri-decifra.vercel.app](https://nutri-decifra.vercel.app/)
 - 💻 **Repositório:** [ProjetoA3-UNP/NutriDecifra](https://github.com/ProjetoA3-UNP/NutriDecifra)
 
+### Contas de teste
+
+| Perfil | E-mail | Senha |
+| --- | --- | --- |
+| Cliente | `cliente@nutridecifra.app` | `Nutri-v8izem7g` |
+| Nutricionista | `nutricionista@nutridecifra.app` | `Nutri-v8izem7g` |
+| Administrador | `admin@nutridecifra.app` | `NutriD3cifra` |
+
 ## Apresentação
 
 Os slides do projeto A3 ficam na pasta [`docs/`](docs/):
