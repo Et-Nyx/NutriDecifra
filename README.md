@@ -22,6 +22,13 @@ Acesse o protótipo interativo no Figma:
 
 > Na tela de **Entrar**, o protótipo oferece três caminhos: conta do cliente (**Minhas compras**), acesso da equipe (**Administrador** ou **Nutricionista**) e recuperação de senha. Para trocar de perfil na demonstração, saia da conta e volte ao login.
 
+## Apresentação
+
+Os slides do projeto A3 ficam na pasta [`docs/`](docs/):
+
+- 📄 [Apresentação A3 em PDF](<docs/NutriDecifra - Apresentação A3.pdf>) — visualização direta no GitHub
+- 📝 [Apresentação A3 em PPTX](<docs/NutriDecifra - Apresentação A3.pptx>) — arquivo editável
+
 ## Equipe
 
 - Rafael Luiz Paulino Medeiros
